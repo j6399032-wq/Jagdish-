@@ -1,0 +1,8 @@
+{
+  "name": "Remix Bharat Tractor Life 3D",
+  "description": "Realistic Indian open-world 3D tractor, vehicle, and farming simulator with 20 vehicles, 8 game modes, WebSocket multiplayer, and complete Unity 3D C# project files by AN Gaming Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
